@@ -145,9 +145,10 @@ Não estou tentando aprender tudo ao mesmo tempo. Minha ideia é construir uma b
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jjoaoSantosp&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=39FF14&count_private=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjoaoSantosp&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=39FF14" />
+<img
+  src="https://github-readme-stats.vercel.app/api?username=jjoaoSantosp&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=dark&bg_color=000000&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF"
+  height="180"
+/>
 
 </div>
 
